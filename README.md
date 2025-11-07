@@ -229,7 +229,7 @@ Instrucciones:
 - Nombres ≤150 caracteres.
 - Consistencia semántica entre entidades.
 
-Genera un backend con Node.js (Express) que:
+Genera un backend con .NET 8 que:
 - Reciba texto de requerimientos en el body.
 - Llame a la API de OpenRouter con el prompt anterior.
 - Valide el JSON retornado.
