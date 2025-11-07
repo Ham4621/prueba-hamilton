@@ -1,0 +1,67 @@
+/* Estilos globales */
+body {
+  overflow-y: auto;
+  margin: 0;
+  padding: 20px;
+  background-color: #F5F7FA;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2C3E50;
+}
+
+.main-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(13, 75, 118, 0.1);
+  padding: 30px;
+  margin-bottom: 20px;
+}
+
+/* Estilos de impresión */
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  .main-container {
+    box-shadow: none;
+    padding: 0;
+  }
+
+  /* Ocultar botones y elementos no necesarios */
+  .btn,
+  .export-buttons,
+  .page-header,
+  .filters-section {
+    display: none !important;
+  }
+
+  /* Asegurar que la tabla se imprima correctamente */
+  .table-container {
+    overflow: visible;
+    page-break-inside: avoid;
+  }
+
+  .table {
+    font-size: 10px;
+  }
+
+  .table thead th {
+    background: #0D4B76 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Mostrar estadísticas */
+  .stats-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-bottom: 20px;
+  }
+
+  /* Asegurar que no se corte en páginas */
+  .results-section {
+    page-break-inside: avoid;
+  }
+}
+
